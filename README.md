@@ -1,2 +1,0 @@
-# rail_track
-FRONTEND REACT PROJ
